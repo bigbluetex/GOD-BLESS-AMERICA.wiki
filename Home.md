@@ -1,0 +1,2 @@
+Welcome to the GOD-BLESS-AMERICA wiki!
+This is where we learn how to become more racism and sexism, I have studied for years, and I believe that it is finally possible to be 100% racism while still being sexism! This is going to be epic.
